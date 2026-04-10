@@ -1,0 +1,222 @@
+:root {
+    --bg-main: #ede7dd;
+    --bg-accent: #fff4dc;
+    --surface: rgba(255, 255, 255, 0.92);
+    --surface-strong: #ffffff;
+    --text-main: #231f1a;
+    --text-soft: #6a6358;
+    --line: rgba(35, 31, 26, 0.12);
+    --accent: #c85b1f;
+    --accent-dark: #8b3b10;
+    --shadow: 0 28px 60px rgba(37, 29, 21, 0.12);
+    --radius-xl: 28px;
+    --radius-lg: 18px;
+}
+
+html,
+body {
+    min-height: 100%;
+}
+
+body.app-shell {
+    background:
+        radial-gradient(circle at top left, var(--bg-accent) 0%, rgba(255, 244, 220, 0.55) 24%, transparent 42%),
+        linear-gradient(180deg, #f6f0e6 0%, var(--bg-main) 100%);
+    color: var(--text-main);
+    font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.brand-link {
+    font-family: Georgia, "Times New Roman", serif;
+    letter-spacing: -0.02em;
+}
+
+a {
+    color: var(--accent-dark);
+}
+
+a:hover {
+    color: var(--accent);
+}
+
+.app-header,
+.app-footer {
+    background: rgba(255, 255, 255, 0.68);
+    backdrop-filter: blur(10px);
+}
+
+.brand-link {
+    color: var(--text-main);
+    font-size: 1.6rem;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.tracking-label {
+    letter-spacing: 0.18em;
+}
+
+.hero-section {
+    padding-bottom: 4rem;
+}
+
+.surface-card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow);
+}
+
+.hero-card {
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-card::after {
+    content: "";
+    position: absolute;
+    inset: auto -10% -35% auto;
+    width: 220px;
+    height: 220px;
+    background: radial-gradient(circle, rgba(200, 91, 31, 0.18) 0%, transparent 70%);
+    pointer-events: none;
+}
+
+.eyebrow {
+    color: var(--accent-dark);
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+}
+
+.hero-metrics {
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+}
+
+.metric-card,
+.hint-box {
+    background: var(--surface-strong);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-lg);
+    padding: 1rem 1.1rem;
+}
+
+.metric-value {
+    display: block;
+    font-size: 1.15rem;
+    font-weight: 700;
+}
+
+.metric-label,
+.result-label {
+    color: var(--text-soft);
+    display: block;
+    font-size: 0.82rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.form-card .form-control {
+    border: 1px solid rgba(35, 31, 26, 0.18);
+    border-radius: 16px;
+    padding: 0.95rem 1rem;
+}
+
+.form-card .form-control:focus {
+    border-color: rgba(200, 91, 31, 0.48);
+    box-shadow: 0 0 0 0.25rem rgba(200, 91, 31, 0.12);
+}
+
+.btn-dark {
+    background: linear-gradient(135deg, #2c241d 0%, #574131 100%);
+    border-color: #2c241d;
+}
+
+.btn-outline-dark {
+    border-color: rgba(35, 31, 26, 0.3);
+}
+
+.result-card {
+    align-items: center;
+    background: var(--surface-strong);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-xl);
+    display: flex;
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+    padding: 1.4rem;
+}
+
+.result-qr {
+    background: #f6f3ee;
+    border: 1px solid var(--line);
+    border-radius: 22px;
+    flex: 0 0 190px;
+    padding: 1rem;
+    text-align: center;
+}
+
+.result-qr img {
+    display: block;
+    height: auto;
+    margin: 0 auto;
+    max-width: 100%;
+}
+
+.result-body {
+    min-width: 0;
+}
+
+.result-links a {
+    display: inline-block;
+    margin-top: 0.2rem;
+    overflow-wrap: anywhere;
+}
+
+.result-meta {
+    color: var(--text-soft);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.hint-box {
+    color: var(--text-soft);
+    height: 100%;
+}
+
+.stats-table th {
+    color: var(--text-soft);
+    font-size: 0.78rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.footer-link {
+    color: var(--accent-dark);
+    text-decoration: none;
+}
+
+@media (max-width: 767.98px) {
+    .result-card {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .result-qr {
+        flex-basis: auto;
+    }
+
+    .brand-link {
+        font-size: 1.35rem;
+    }
+}

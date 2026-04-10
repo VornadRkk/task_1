@@ -1,0 +1,8 @@
+/vendor/
+/runtime/*
+!/runtime/.gitignore
+/web/assets/*
+!/web/assets/.gitignore
+/.idea/
+/.vscode/
+/.env
